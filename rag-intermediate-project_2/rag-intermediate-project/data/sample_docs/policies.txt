@@ -1,0 +1,26 @@
+Nimbus Cloud Storage — Policies
+
+Refund Policy:
+Paid subscriptions can be cancelled at any time from the billing page.
+If you cancel within 14 days of your initial purchase, you are eligible
+for a full refund. Refunds requested after the 14-day window are issued
+as a pro-rated credit toward a future billing cycle rather than a cash
+refund. Annual plans cancelled after 14 days are refunded on a pro-rated
+monthly basis for unused months.
+
+Data Retention Policy:
+When you delete a file, it moves to the Trash folder and is retained for
+30 days before permanent deletion. Deleted accounts have their data
+retained for 90 days in case of accidental cancellation, after which all
+data is permanently and irreversibly erased.
+
+Privacy Policy Summary:
+Nimbus does not sell user data to third parties. Files are encrypted at
+rest using AES-256 and in transit using TLS 1.3. Only the account holder
+holds the encryption keys required to decrypt file contents; Nimbus
+staff cannot read the contents of your files.
+
+Acceptable Use Policy:
+Users may not upload content that infringes copyright, distributes
+malware, or violates applicable law. Violations may result in content
+removal and, for repeated or severe violations, account suspension.

@@ -1,0 +1,26 @@
+Nimbus Cloud Storage — Frequently Asked Questions
+
+Q: How do I reset my password?
+A: Go to the login page and click "Forgot password." Enter the email
+address associated with your account and we will send a secure reset
+link that expires after 30 minutes. If you do not receive the email
+within 5 minutes, check your spam folder or contact support.
+
+Q: Can I access my files offline?
+A: Yes. The desktop and mobile apps let you mark specific folders for
+offline availability. Files marked offline are synced automatically the
+next time you connect to the internet.
+
+Q: How do I share a file with someone who doesn't have a Nimbus account?
+A: Right-click any file and choose "Share via link." You can set the
+link to expire after a set number of days and optionally require a
+password to open it.
+
+Q: What happens if I exceed my storage limit?
+A: You will not be able to upload new files until you either free up
+space or upgrade your plan. Existing files remain safe and accessible.
+
+Q: Is two-factor authentication supported?
+A: Yes, we support both SMS-based codes and authenticator apps like
+Google Authenticator or Authy. We strongly recommend enabling 2FA in
+your account security settings.

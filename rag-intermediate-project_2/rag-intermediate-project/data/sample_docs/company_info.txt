@@ -1,0 +1,18 @@
+Nimbus Cloud Storage — Company Overview
+
+Nimbus Cloud Storage was founded in 2019 and provides secure, encrypted
+cloud storage for individuals and small businesses. Our headquarters is
+located in Austin, Texas, with a remote-first engineering team spread
+across North America and Europe.
+
+Office hours for customer support are Monday through Friday, 8 AM to 8 PM
+Central Time, and Saturday 10 AM to 4 PM Central Time. We are closed on
+Sundays and major US holidays.
+
+Nimbus offers three subscription tiers: Basic (5 GB, free), Plus (500 GB,
+$6.99/month), and Pro (2 TB, $14.99/month). All tiers include end-to-end
+encryption and automatic device sync.
+
+Our engineering team ships new features roughly every two weeks, and we
+publish a public changelog on our website. Security audits are performed
+quarterly by an independent third party.
